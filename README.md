@@ -28,7 +28,7 @@ I'm currently learning UI/UX design and web development while working on creativ
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nurfaizamaghfiroh2826-lab&show_icons=true)
+- 💻 GitHub: [@nurfaizamaghfiroh2826-lab](https://github.com/nurfaizamaghfiroh2826-lab)
 
 ---
 
